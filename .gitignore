@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Traces (keep example traces only)
+traces/*.jsonl
+!traces/example_*.jsonl
+
+# Eval temp outputs
+evals/results_*.json
